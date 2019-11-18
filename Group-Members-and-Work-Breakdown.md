@@ -1,4 +1,6 @@
-``` { Brian Tjoe Walsh, Max Phillips, Justin Nguyen } = require('groupMembers');
+``` 
+
+{ Brian Tjoe Walsh, Max Phillips, Justin Nguyen } = require('groupMembers');
 
 const workBreakdown = {
 
