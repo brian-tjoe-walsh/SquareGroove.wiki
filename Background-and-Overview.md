@@ -1,0 +1,5 @@
+VibeLoop is a javascript application that allows for a loopable section--the speed of which will be adjustable--that starts as empty grids of possible sounds. A grid will be navigated horizontally, with each position within the column being a different note that can be programmed. When each position on the grid is clicked, that note will chime when the player passes the specific column. This will allow users to program their own beats through this constant loop.
+
+There will be two separate grids: one for notes, and another for programmable drum sounds. There will also be built in drum loops already available, that will provide users with specific rhythms and tempos to work off of. There will also be programmable keyboard keys that align with each of the sounds, but will not modify their programmed grid. This will allow for improvisation on top of a loop.  
+
+After a user has created a loop they enjoy, they will be able to save it to their specific users show page, which will also be accessible on the main loops index page. 
