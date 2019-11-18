@@ -1,6 +1,6 @@
-{ Brian Tjoe Walsh, Max Phillips, Justin Nguyen } = require('groupMembers');
+``` { Brian Tjoe Walsh, Max Phillips, Justin Nguyen } = require('groupMembers');
 
-const Work Breakdown = {
+const workBr> eakdown = {
 
 Day 1: { Work collaboratively on User Authentication, hopefully have it finished by end of day. }
 
@@ -27,3 +27,5 @@ Day 5: {
 }
 
 }
+
+```
